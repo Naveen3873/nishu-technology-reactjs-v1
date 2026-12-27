@@ -77,5 +77,5 @@ If you change the phone number, update `PHONE`, `PHONE_LINK` and the number insi
 
 ## Contact
 
-- Phone and WhatsApp: +91 93631 64329
+- Phone and WhatsApp: +91 99524 40512
 - Email: nishutechnologysolutions@gmail.com

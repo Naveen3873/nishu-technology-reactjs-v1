@@ -1,10 +1,10 @@
 // All website text that changes often lives here.
-export const PHONE = '+91 93631 64329';
-export const PHONE_LINK = 'tel:+919363164329';
+export const PHONE = '+91 99524 40512';
+export const PHONE_LINK = 'tel:+919952440512';
 export const EMAIL = 'nishutechnologysolutions@gmail.com';
 
 export const whatsappLink = (text) =>
-  'https://wa.me/919363164329' + (text ? `?text=${encodeURIComponent(text)}` : '');
+  'https://wa.me/919952440512' + (text ? `?text=${encodeURIComponent(text)}` : '');
 
 export const NAV = [
   ['#services', 'Services'],
