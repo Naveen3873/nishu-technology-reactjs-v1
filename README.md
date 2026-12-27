@@ -54,7 +54,9 @@ src/
   main.jsx              App start point
   App.jsx               Page layout, footer and mobile bar
   data.js               Phone, email and all list content
-  styles.css            All styles
+  styles.css            Page styles
+  screens.js            Phone preview designs for each business
+  screens.css           Styles for those designs
   components/
     Header.jsx
     Hero.jsx
@@ -66,7 +68,8 @@ src/
 
 ## Change the content
 
-- Phone, email, services, questions and sample screens: `src/data.js`
+- Phone, email, services, questions and projects: `src/data.js`
+- Phone preview designs: `src/screens.js` and `src/screens.css`
 - Headings and paragraphs: the files in `src/components`
 - Colours: the `:root` block at the top of `src/styles.css`
 
