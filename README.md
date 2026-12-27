@@ -6,6 +6,7 @@ Website for NISHU Technology Solutions. We build websites and business software 
 
 - Works on mobile, tablet and desktop
 - Sample phone preview for boutique, catering, clinic, interiors and coaching businesses
+- Projects section with screenshots
 - Services, experience, five-step process, about and common questions
 - Contact form that opens WhatsApp with the message already typed
 - Fixed Call and WhatsApp buttons on mobile
@@ -59,6 +60,7 @@ src/
     Hero.jsx
     PhonePreview.jsx
     Sections.jsx        Services, Experience, Process, About
+    Projects.jsx
     Contact.jsx
 ```
 
