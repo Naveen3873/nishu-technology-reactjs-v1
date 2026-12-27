@@ -109,4 +109,3 @@ export const PROJECTS = [
   }
 ];
 
-export const GITHUB = 'https://github.com/Naveen3873';
