@@ -98,16 +98,23 @@ export const PROJECTS = [
     "text": "Login with admin and user roles. Admin approves or rejects users and views salary details.",
     "tech": "React, Node.js",
     "image": "employee",
-    "alt": "Admin dashboard listing users with accept and reject buttons"
+    "alt": "Design of an admin dashboard with employee list and approve and reject buttons",
+    "preview": true
   },
   {
     "title": "Clothing online store",
-    "text": "A client project. Product page with colour-wise prices, size choice, cart, wishlist and reward points."
+    "text": "A client project. Product page with colour-wise prices, size choice, cart, wishlist and reward points.",
+    "image": "store",
+    "alt": "Design of a clothing product page with colours, sizes, cart and reward points",
+    "preview": true
   },
   {
     "title": "Mobile billing app",
     "text": "Offline Android billing for a small shop: bills, daily sales and Excel export.",
-    "tech": "React Native, TypeScript, SQLite"
+    "tech": "React Native, TypeScript, SQLite",
+    "image": "billing",
+    "alt": "Design of three billing app screens: sales, new bill and bill list",
+    "preview": true
   }
 ];
 
