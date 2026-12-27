@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import PhonePreview from './PhonePreview';
-import { PHONE, PHONE_LINK, SAMPLES, whatsappLink } from '../data';
+import { SCREENS } from '../screens';
+import { PHONE, PHONE_LINK, whatsappLink } from '../data';
 
 export default function Hero() {
   const [type, setType] = useState('Boutique');
@@ -17,12 +18,12 @@ export default function Hero() {
           </div>
           <p className="pick">What is your business? See a sample on the phone.</p>
           <div className="chips" role="group" aria-label="Business type">
-            {Object.keys(SAMPLES).map((key) => (
+            {Object.keys(SCREENS).map((key) => (
               <button key={key} type="button" aria-pressed={key === type} onClick={() => setType(key)}>{key}</button>
             ))}
           </div>
         </div>
-        <PhonePreview sample={SAMPLES[type]} />
+        <PhonePreview type={type} />
       </div>
     </section>
   );
