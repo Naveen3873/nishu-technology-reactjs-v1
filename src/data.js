@@ -15,19 +15,6 @@ export const NAV = [
 ];
 
 // Sample phone screens shown in the hero section.
-export const SAMPLES = {
-  Boutique: { name: 'Your Boutique', head: 'New arrivals for the festive season', button: 'Order on WhatsApp', color: '#b81d5b', soft: '#fbe9f0',
-    items: [['Silk sarees', 'View'], ['Blouse stitching', 'Book'], ["Kids' wear", 'View'], ['Pay online', 'UPI']] },
-  Catering: { name: 'Your Catering', head: 'Feasts for weddings and functions', button: 'Ask for a quote', color: '#a8480c', soft: '#fcefe4',
-    items: [['Wedding menu', 'View'], ['Birthday packages', 'View'], ['Check your date', 'Book'], ['Photo gallery', 'Open']] },
-  Clinic: { name: 'Your Dental Clinic', head: 'Book your visit without waiting', button: 'Book on WhatsApp', color: '#0b6e86', soft: '#e4f3f6',
-    items: [['Cleaning', 'Book'], ['Root canal', 'Book'], ['Doctor and timings', 'View'], ['Directions', 'Map']] },
-  Interiors: { name: 'Your Interiors', head: 'See our finished homes and kitchens', button: 'Request a site visit', color: '#5a4a2f', soft: '#f2eee4',
-    items: [['Modular kitchens', 'View'], ['Living rooms', 'View'], ['Office interiors', 'View'], ['Site visit', 'Book']] },
-  Coaching: { name: 'Your Academy', head: 'Admissions open for the new batch', button: 'Enquire now', color: '#3d3aa8', soft: '#eceafb',
-    items: [['Courses', 'View'], ['Batch timings', 'View'], ['Online test', 'Start'], ['Fee payment', 'Pay']] },
-};
-
 export const SERVICES = [
   ['Business website', 'Mobile-friendly pages for your products or services, an enquiry form and a WhatsApp button.', 'Customers can find and contact you.'],
   ['Online shop', 'Product catalogue, cart, orders and an admin screen you manage yourself.', 'You can sell beyond your shop.'],
@@ -35,6 +22,8 @@ export const SERVICES = [
   ['WhatsApp and follow-up tools', 'Messages to customers who agreed to receive them, campaign scheduling and lead tracking.', 'You do not miss enquiries.'],
   ['Faster software', 'Fixing slow pages, slow reports and slow database queries.', 'Your staff and customers wait less.'],
   ['Reports and cloud cost', 'Sales dashboards, Excel export, and a review of your AWS server and database use.', 'You see your numbers and avoid waste.'],
+  ['Mobile app', 'Android apps built with React Native, such as billing, orders and bookings. Can work offline.', 'Your work runs on your phone.'],
+  ['AI chatbot', 'A chat assistant that answers from your own documents using RAG, and shows where the answer came from.', 'Common questions get quick answers.'],
 ];
 
 export const EXPERIENCE = [
@@ -58,6 +47,8 @@ export const TOOLS = [
   ['Server side', 'Java, Spring Boot, Node.js, Python'],
   ['Databases', 'MongoDB, PostgreSQL, MySQL, Redis'],
   ['Cloud and security', 'AWS, Docker, GitHub Actions, secure login, user roles, activity logs'],
+  ['Mobile apps', 'React Native, TypeScript, SQLite'],
+  ['AI', 'AI chatbots, RAG (answers from your documents), vector search'],
 ];
 
 export const FAQ = [
