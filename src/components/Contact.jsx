@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { BUSINESS_TYPES, EMAIL, PHONE, PHONE_LINK, whatsappLink } from '../data';
+import { BUSINESS_TYPES, EMAIL, GITHUB, PHONE, PHONE_LINK, whatsappLink } from '../data';
 
 export default function Contact() {
   const [form, setForm] = useState({ name: '', type: BUSINESS_TYPES[0], need: '' });
@@ -17,7 +17,8 @@ export default function Contact() {
           <p>Fill in three things and send them on WhatsApp. Or call us directly.</p>
           <address>
             Phone and WhatsApp: <a href={PHONE_LINK}>{PHONE}</a><br />
-            Email: <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
+            Email: <a href={`mailto:${EMAIL}`}>{EMAIL}</a><br />
+            GitHub: <a href={GITHUB} target="_blank" rel="noopener noreferrer">github.com/Naveen3873</a>
           </address>
         </div>
         <form className="form" onSubmit={(e) => e.preventDefault()}>
