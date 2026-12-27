@@ -6,13 +6,8 @@ export default function Header() {
       <div className="wrap">
         <a className="logo" href="#top">
           <svg viewBox="0 0 32 32" aria-hidden="true">
-            <g fill="#f4b400">
-              <ellipse cx="16" cy="7" rx="4.5" ry="7" />
-              <ellipse cx="16" cy="25" rx="4.5" ry="7" />
-              <ellipse cx="7" cy="16" rx="7" ry="4.5" />
-              <ellipse cx="25" cy="16" rx="7" ry="4.5" />
-            </g>
-            <circle cx="16" cy="16" r="4.5" fill="#fff" />
+            <rect width="32" height="32" rx="8" fill="#f4b400" />
+            <path d="M9 24V8l14 16V8" fill="none" stroke="#161a4a" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
           NISHU Technology
         </a>
