@@ -8,6 +8,7 @@ export const whatsappLink = (text) =>
 
 export const NAV = [
   ['#services', 'Services'],
+  ['#projects', 'Projects'],
   ['#experience', 'Experience'],
   ['#process', 'How we work'],
   ['#about', 'About'],
@@ -68,3 +69,46 @@ export const FAQ = [
 ];
 
 export const BUSINESS_TYPES = ['Boutique or shop', 'Catering or food', 'Clinic', 'Interiors or construction', 'Coaching or training', 'Other'];
+
+// Projects section. "image" matches a picture in components/Projects.jsx.
+export const PROJECTS = [
+  {
+    "title": "Personal finance tracker",
+    "text": "Dashboard for income, expenses, wallets, budgets and savings goals. Front end demo.",
+    "tech": "React, TypeScript",
+    "image": "finance",
+    "alt": "Finance dashboard with income, expense, savings and wallet cards"
+  },
+  {
+    "title": "Bike consultancy system",
+    "text": "Admin and user screens for vehicle stock, expenses and profit and loss reports.",
+    "tech": "React, Node.js, MongoDB",
+    "image": "bike",
+    "alt": "Bike consultancy dashboard with stock, sales and revenue"
+  },
+  {
+    "title": "Document chatbot",
+    "text": "Upload a PDF and ask questions. Answers come from the document, with page numbers.",
+    "tech": "React, Node.js, MongoDB vector search",
+    "image": "chatbot",
+    "alt": "Chat screen answering a question from a PDF with page numbers"
+  },
+  {
+    "title": "Employee management system",
+    "text": "Login with admin and user roles. Admin approves or rejects users and views salary details.",
+    "tech": "React, Node.js",
+    "image": "employee",
+    "alt": "Admin dashboard listing users with accept and reject buttons"
+  },
+  {
+    "title": "Clothing online store",
+    "text": "A client project. Product page with colour-wise prices, size choice, cart, wishlist and reward points."
+  },
+  {
+    "title": "Mobile billing app",
+    "text": "Offline Android billing for a small shop: bills, daily sales and Excel export.",
+    "tech": "React Native, TypeScript, SQLite"
+  }
+];
+
+export const GITHUB = 'https://github.com/Naveen3873';

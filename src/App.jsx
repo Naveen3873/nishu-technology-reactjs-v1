@@ -1,6 +1,7 @@
 import Header from './components/Header';
 import Hero from './components/Hero';
 import { Services, Experience, Process, About } from './components/Sections';
+import Projects from './components/Projects';
 import Contact from './components/Contact';
 import { PHONE_LINK, whatsappLink } from './data';
 
@@ -11,6 +12,7 @@ export default function App() {
       <main id="top">
         <Hero />
         <Services />
+        <Projects />
         <Experience />
         <Process />
         <About />
