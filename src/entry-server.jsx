@@ -14,6 +14,7 @@ export const schema = (url) => ({
       name: 'NISHU Technology Solutions',
       url,
       image: `${url}og.png`,
+      logo: `${url}logo-512.png`,
       telephone: '+919952440512',
       email: EMAIL,
       address: { '@type': 'PostalAddress', addressLocality: 'Madurai', addressRegion: 'Tamil Nadu', addressCountry: 'IN' },
